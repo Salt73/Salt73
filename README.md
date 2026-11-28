@@ -80,8 +80,6 @@
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="75" height="75" />
   </a>&nbsp;&nbsp;&nbsp;
-
-  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
     <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="70" height="70" />
   </a>&nbsp;&nbsp;&nbsp;
@@ -141,16 +139,16 @@ Outside of pipelines and data quality checks, I’m a tech enthusiast who loves 
 ## 🤝 Connect with Me
 
 <p align="left">
-  <a href="mailto:msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" title="Email: msultann12234@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail" height="48" width="60" />
+  <a href="https://mail.google.com/mail/?view=cm&to=msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" title="Email: msultann12234@gmail.com">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail" height="60" width="76" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/mohammedsltn" target="_blank" rel="noopener noreferrer" title="LinkedIn: Mohammed Sultan">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="48" width="60" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="60" width="60" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" title="Discord: _msltn_">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord (_msltn_)" height="48" width="60" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord (_msltn_)" height="60" width="72" />
   </a>
 </p>
 
