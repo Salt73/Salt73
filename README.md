@@ -119,9 +119,6 @@
 - [Molly](https://github.com/Salt73/Molly)  
   your cheerful AI assistant, always ready to listen, chat, and spark up smart conversations the moment you call her name!
 
-- [Plant-Co.-performance-analysis-Dashboard](https://github.com/Salt73/Plant-Co.-performance-analysis-Dashboard)  
-  Interactive PowerBI dashboard analyzing key performance metrics.
-
 - [Financial_Risk_Modeling](https://github.com/Salt73/Financial_Risk_Modeling)  
   Modeling to assess and manage financial risks using data science techniques.
 
