@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Microsoft Fabric">
+  <defs>
+    <linearGradient id="fabTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4CE0B3"/>
+      <stop offset="100%" stop-color="#11A87B"/>
+    </linearGradient>
+    <linearGradient id="fabMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1EC293"/>
+      <stop offset="100%" stop-color="#0E7A5F"/>
+    </linearGradient>
+    <linearGradient id="fabBot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D8C6D"/>
+      <stop offset="100%" stop-color="#084C3E"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottom ribbon -->
+  <path d="M12 41 C12 37 15 34 19 34 L36 34 C39 34 41 36 40 39 L37 50 C36 53 33 55 30 55 L17 55 C14 55 12 52 12 49 Z" fill="url(#fabBot)"/>
+  <!-- Middle ribbon -->
+  <path d="M12 28 C12 24 15 21 19 21 L46 21 C49 21 51 23 50 26 L47 36 C46 39 43 41 40 41 L19 41 C15 41 12 44 12 48 Z" fill="url(#fabMid)"/>
+  <!-- Top ribbon -->
+  <path d="M12 16 C12 12 15 9 19 9 L52 9 C55 9 57 11 56 14 L53 23 C52 26 49 28 46 28 L19 28 C15 28 12 31 12 35 Z" fill="url(#fabTop)"/>
+</svg>

@@ -20,23 +20,11 @@
 
 ## 🎯 Key Focus Areas
 
-<p>
-  <a href="https://spark.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/-Data_Engineering-0A66C2?style=for-the-badge&logo=apachespark&logoColor=white" alt="Data Engineering" />
-  </a>
-  <a href="https://greatexpectations.io/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/-Data_Quality_(GX)-FF6310?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Data Quality" />
-  </a>
-  <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/-Streaming_Pipelines-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Streaming Pipelines" />
-  </a>
-  <a href="https://www.teradata.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/-Enterprise_Data_Warehousing-F37440?style=for-the-badge&logo=teradata&logoColor=white" alt="Enterprise Data Warehousing" />
-  </a>
-  <a href="https://www.microsoft.com/en-us/microsoft-fabric" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/-Microsoft_Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Fabric" />
-  </a>
-</p>
+- **Data Engineering:** End-to-end batch & distributed ETL/ELT pipelines with PySpark, Airflow, and dbt
+- **Data Quality & Observability:** Automated validation suites, schema checks, and data contracts with Great Expectations
+- **Streaming Pipelines:** Real-time event ingestion and processing with Apache Kafka
+- **Enterprise Data Warehousing:** Large-scale modeling, SQL optimization, and querying on Teradata, PostgreSQL, MS SQL Server, and MySQL
+- **Modern Lakehouse Platforms:** Unified analytics and data integration with Microsoft Fabric and Docker
 
 ---
 
@@ -75,13 +63,16 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original-wordmark.svg" alt="PySpark / Apache Spark" width="75" height="75" />
   </a>
   <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original-wordmark.svg" alt="Apache Kafka" width="75" height="75" />
+    <img src="https://cdn.simpleicons.org/apachekafka/00B4D8" alt="Apache Kafka" width="70" height="70" />
   </a>
   <a href="https://airflow.apache.org/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg" alt="Apache Airflow" width="70" height="70" />
   </a>
   <a href="https://www.getdbt.com/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
     <img src="https://seeklogo.com/images/D/dbt-logo-500AB0BAA7-seeklogo.com.png" alt="dbt" width="70" height="70" />
+  </a>
+  <a href="https://www.microsoft.com/en-us/microsoft-fabric" target="_blank" rel="noreferrer" style="margin-right: 22px;">
+    <img src="./assets/microsoft-fabric.svg" alt="Microsoft Fabric" width="70" height="70" />
   </a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="75" height="75" />
@@ -163,14 +154,14 @@ Outside of pipelines and data quality checks, I’m a tech enthusiast who loves 
 ## 🤝 Connect with Me
 
 <p align="left">
-  <a href="mailto:msultann12234@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Email-msultann12234%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohammed Sultan" />
+  <a href="mailto:msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" style="margin-right: 35px;" title="Email: msultann12234@gmail.com">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail" height="50" width="65" />
   </a>
-  <a href="https://www.linkedin.com/in/msultann12234/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Mohammed_Sultan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/msultann12234/" target="_blank" rel="noopener noreferrer" style="margin-right: 35px;" title="LinkedIn: Mohammed Sultan">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="50" width="65" />
   </a>
-  <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" title="Add me on Discord: _msltn_">
-    <img src="https://img.shields.io/badge/Discord-%40__msltn__-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: @_msltn_" />
+  <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" style="margin-right: 35px;" title="Discord: _msltn_">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord (_msltn_)" height="50" width="65" />
   </a>
 </p>
 
