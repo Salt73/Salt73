@@ -113,10 +113,10 @@
 - **[Mojo the scraper](https://github.com/Salt73/Mojo-the-scraper)**  
   Just scrap it 🕸️🕷️: A Streamlit web-scraping & data-extraction app with Playwright/Selenium JS rendering, polite `robots.txt` checks, scheduled capture vaults, and instant CSV/Excel/JSON export.
 
-- **[Molly](https://github.com/Salt73/Molly)**  
+- **[Molly the assistant](https://github.com/Salt73/Molly)**  
   Your cheerful AI voice & text assistant powered by the `google-genai` SDK (`gemini-3.8-flash` with automatic fallback), wake-word detection, and smooth voice synthesis.
 
-- **[Molena](https://github.com/Salt73/Molena)**  
+- **[Molena the parrot](https://github.com/Salt73/Molena)**  
   Your bilingual parrot desktop companion that listens in English or Arabic, transcribes with timestamps, repeats phrases aloud on demand, and exports transcripts.
 
 - **[Financial Risk Modeling](https://github.com/Salt73/Financial_Risk_Modeling)**  
