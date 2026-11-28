@@ -139,7 +139,7 @@ Outside of pipelines and data quality checks, I’m a tech enthusiast who loves 
 ## 🤝 Connect with Me
 
 <p align="left">
-  <a href="mailto:msultann12234@gmail.com" title="Email: msultann12234@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" title="Email via Gmail: msultann12234@gmail.com">
     <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Email (msultann12234@gmail.com)" height="60" width="76" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -150,6 +150,10 @@ Outside of pipelines and data quality checks, I’m a tech enthusiast who loves 
   <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" title="Discord: _msltn_">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord (_msltn_)" height="60" width="72" />
   </a>
+</p>
+
+<p align="left">
+  📧 Direct Email: <a href="mailto:msultann12234@gmail.com"><code>msultann12234@gmail.com</code></a> &nbsp;|&nbsp; 💬 Discord: <code>_msltn_</code>
 </p>
 
 ---
