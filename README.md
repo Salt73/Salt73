@@ -143,9 +143,6 @@
 - **[Molena](https://github.com/Salt73/Molena)**  
   Your bilingual parrot desktop companion that listens in English or Arabic, transcribes with timestamps, repeats phrases aloud on demand, and exports transcripts.
 
-- **[Plant-Co.-performance-analysis-Dashboard](https://github.com/Salt73/Plant-Co.-performance-analysis-Dashboard)**  
-  Interactive Power BI dashboard analyzing key business & operational performance metrics.
-
 - **[Financial_Risk_Modeling](https://github.com/Salt73/Financial_Risk_Modeling)**  
   End-to-end European P2P credit risk modeling & Flask prediction web app built on Bondora lending data.
 
