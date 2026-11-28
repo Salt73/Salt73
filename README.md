@@ -71,38 +71,26 @@
   <a href="https://www.getdbt.com/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
     <img src="https://seeklogo.com/images/D/dbt-logo-500AB0BAA7-seeklogo.com.png" alt="dbt" width="70" height="70" />
   </a>
-  <a href="https://www.microsoft.com/en-us/microsoft-fabric" target="_blank" rel="noreferrer" style="margin-right: 22px;">
-    <img src="./assets/microsoft-fabric.svg" alt="Microsoft Fabric" width="70" height="70" />
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="75" height="75" />
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="70" height="70" />
-  </a>
-  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="70" height="70" />
-  </a>
-  <a href="https://www.tableau.com/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
-    <img src="https://images.seeklogo.com/logo-png/22/1/tableau-software-logo-png_seeklogo-222998.png" alt="Tableau" width="70" height="70" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="70" height="70" />
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://greatexpectations.io/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Great_Expectations-Data_Quality-FF6310?style=flat-square" alt="Great Expectations" />
-  </a>
   <a href="https://www.microsoft.com/en-us/microsoft-fabric" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Microsoft_Fabric-Lakehouse_%26_Pipelines-117865?style=flat-square" alt="Microsoft Fabric" />
-  </a>
-  <a href="https://www.teradata.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Teradata-Enterprise_DWH-F37440?style=flat-square&logo=teradata&logoColor=white" alt="Teradata" />
-  </a>
-  <a href="https://spark.apache.org/docs/latest/api/python/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/PySpark-Distributed_ETL-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+    <img src="./assets/microsoft-fabric.svg" alt="Microsoft Fabric" width="70" height="70" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://greatexpectations.io/" target="_blank" rel="noreferrer">
+    <img src="./assets/great-expectations.svg" alt="Great Expectations (GX)" width="66" height="66" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="75" height="75" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="70" height="70" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="70" height="70" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tableau.com/" target="_blank" rel="noreferrer">
+    <img src="https://images.seeklogo.com/logo-png/22/1/tableau-software-logo-png_seeklogo-222998.png" alt="Tableau" width="70" height="70" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="70" height="70" />
   </a>
 </p>
 
@@ -141,7 +129,7 @@
 
 ## 📝 Articles & Knowledge Sharing
 
-- Regularly sharing insights on Data Engineering, Data Quality, and analytics on [LinkedIn](https://www.linkedin.com/in/msultann12234/)
+- Regularly sharing insights on Data Engineering, Data Quality, and analytics on [LinkedIn](https://www.linkedin.com/in/mohammedsltn)
 
 ---
 
@@ -154,14 +142,16 @@ Outside of pipelines and data quality checks, I’m a tech enthusiast who loves 
 ## 🤝 Connect with Me
 
 <p align="left">
-  <a href="mailto:msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" style="margin-right: 35px;" title="Email: msultann12234@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail" height="50" width="65" />
+  <a href="mailto:msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" title="Email: msultann12234@gmail.com">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail" height="48" width="60" />
   </a>
-  <a href="https://www.linkedin.com/in/msultann12234/" target="_blank" rel="noopener noreferrer" style="margin-right: 35px;" title="LinkedIn: Mohammed Sultan">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="50" width="65" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohammedsltn" target="_blank" rel="noopener noreferrer" title="LinkedIn: Mohammed Sultan">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="48" width="60" />
   </a>
-  <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" style="margin-right: 35px;" title="Discord: _msltn_">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord (_msltn_)" height="50" width="65" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" title="Discord: _msltn_">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord (_msltn_)" height="48" width="60" />
   </a>
 </p>
 
