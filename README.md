@@ -110,7 +110,7 @@
 
 ## 💼 Featured Projects
 
-- **[Mojo-the-scraper](https://github.com/Salt73/Mojo-the-scraper)**  
+- **[Mojo the scraper](https://github.com/Salt73/Mojo-the-scraper)**  
   Just scrap it 🕸️🕷️: A Streamlit web-scraping & data-extraction app with Playwright/Selenium JS rendering, polite `robots.txt` checks, scheduled capture vaults, and instant CSV/Excel/JSON export.
 
 - **[Molly](https://github.com/Salt73/Molly)**  
@@ -119,7 +119,7 @@
 - **[Molena](https://github.com/Salt73/Molena)**  
   Your bilingual parrot desktop companion that listens in English or Arabic, transcribes with timestamps, repeats phrases aloud on demand, and exports transcripts.
 
-- **[Financial_Risk_Modeling](https://github.com/Salt73/Financial_Risk_Modeling)**  
+- **[Financial Risk Modeling](https://github.com/Salt73/Financial_Risk_Modeling)**  
   End-to-end European P2P credit risk modeling & Flask prediction web app built on Bondora lending data.
 
 ---
