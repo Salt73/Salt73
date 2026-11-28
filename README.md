@@ -111,7 +111,7 @@
 ## 💼 Featured Projects
 
 - **[Mojo-the-scraper](https://github.com/Salt73/Mojo-the-scraper)**  
-  Just scrap it 🕸️🕷️ — A Streamlit web-scraping & data-extraction app with Playwright/Selenium JS rendering, polite `robots.txt` checks, scheduled capture vaults, and instant CSV/Excel/JSON export.
+  Just scrap it 🕸️🕷️: A Streamlit web-scraping & data-extraction app with Playwright/Selenium JS rendering, polite `robots.txt` checks, scheduled capture vaults, and instant CSV/Excel/JSON export.
 
 - **[Molly](https://github.com/Salt73/Molly)**  
   Your cheerful AI voice & text assistant powered by the `google-genai` SDK (`gemini-3.8-flash` with automatic fallback), wake-word detection, and smooth voice synthesis.
