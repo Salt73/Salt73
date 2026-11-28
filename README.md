@@ -139,8 +139,8 @@ Outside of pipelines and data quality checks, I’m a tech enthusiast who loves 
 ## 🤝 Connect with Me
 
 <p align="left">
-  <a href="https://mail.google.com/mail/?view=cm&to=msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" title="Email: msultann12234@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail" height="60" width="76" />
+  <a href="mailto:msultann12234@gmail.com" title="Email: msultann12234@gmail.com">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Email (msultann12234@gmail.com)" height="60" width="76" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/mohammedsltn" target="_blank" rel="noopener noreferrer" title="LinkedIn: Mohammed Sultan">
