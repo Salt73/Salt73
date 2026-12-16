@@ -110,17 +110,23 @@
 
 ## 💼 Featured Projects
 
-- **[Mojo the scraper](https://github.com/Salt73/Mojo-the-scraper)**  
-  Just scrap it 🕸️🕷️: A Streamlit web-scraping & data-extraction app with Playwright/Selenium JS rendering, polite `robots.txt` checks, scheduled capture vaults, and instant CSV/Excel/JSON export.
+1. **[🧸 Teddy the Profiler](https://github.com/Salt73/Teddy-the-profiler)**  
+   A cozy, read-only Teradata data-quality desktop profiler that inspects every column for distinct distributions, NULLs, and negative values, exporting clean Excel-ready CSV reports with one-click setup.
 
-- **[Molly the assistant](https://github.com/Salt73/Molly)**  
-  Your cheerful AI voice & text assistant powered by the `google-genai` SDK (`gemini-3.8-flash` with automatic fallback), wake-word detection, and smooth voice synthesis.
+2. **[👁️ The EYE](https://github.com/Salt73/The-Eye)**  
+   An all-seeing **Online + Offline** desktop vision app with two modes: **READ** (extracts words, numbers, and symbols in Arabic, English & Latin scripts from any image) and **DESCRIBE** (detailed scene overview, exact object counts, colors & visible text).
 
-- **[Molena the parrot](https://github.com/Salt73/Molena)**  
-  Your bilingual parrot desktop companion that listens in English or Arabic, transcribes with timestamps, repeats phrases aloud on demand, and exports transcripts.
+3. **[🕵️ The Detective](https://github.com/Salt73/The-Detective)**  
+   A noir **Online + Offline** fake-news & credibility investigator that pairs AI/transformer scoring with explainable forensic clues (English & Arabic clickbait triggers, source anchors) and verification checklists.
 
-- **[Financial Risk Modeling](https://github.com/Salt73/Financial_Risk_Modeling)**  
-  End-to-end European P2P credit risk modeling & Flask prediction web app built on Bondora lending data.
+4. **[🐵 Mojo the Scraper](https://github.com/Salt73/Mojo-the-scraper)**  
+   Just scrap it 🕸️🕷️ — A Streamlit web-scraping & data-extraction app with Playwright/Selenium JS rendering, polite `robots.txt` checks, scheduled capture vaults (`mojo_loot/`), built-in Plotly quality analytics, and 1-click launch.
+
+5. **[🤖 Molly the Assistant](https://github.com/Salt73/Molly-the-assistant)**  
+   Your cheerful AI voice & desktop chat companion powered by the modern `google-genai` SDK (`gemini-3.8-flash` with automatic fallback), smooth multi-sentence speech synthesis, and a friendly one-click GUI.
+
+6. **[🦜 Molena the Parrot](https://github.com/Salt73/Molena-the-parrot)**  
+   Your bilingual desktop speech companion that listens in English or Arabic with 15-second silence auto-stop, echoes phrases aloud with on-demand Repeat, and exports timestamped transcripts.
 
 ---
 
