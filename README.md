@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Mohammed Sultan</h1>
+<h1 align="center">Hi, I'm Mohammed Sultan</h1>
 
 <h3 align="center">Data Engineer | Data Quality & Modern Data Platforms</h3>
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 🌟 Core Strengths
+## Core Strengths
 
 - Building scalable **ETL / ELT & streaming pipelines** with **PySpark**, **Apache Kafka**, **Apache Airflow**, and **dbt**
 - Designing automated **Data Quality & validation frameworks** using **Great Expectations** to catch anomalies before they hit downstream consumers
@@ -18,7 +18,7 @@
 
 ---
 
-## 🎯 Key Focus Areas
+## Key Focus Areas
 
 - **Data Engineering:** End-to-end batch & distributed ETL/ELT pipelines with PySpark, Airflow, and dbt
 - **Data Quality & Observability:** Automated validation suites, schema checks, and data contracts with Great Expectations
@@ -28,13 +28,13 @@
 
 ---
 
-## 🌱 Current Focus
+## Current Focus
 
 - Deepening expertise in **Data Engineering**, **automated Data Quality & observability**, and **scalable lakehouse architectures** (PySpark, Kafka, Airflow, dbt, Teradata, and Microsoft Fabric)
 
 ---
 
-## 🗣 Languages & Databases
+## Languages & Databases
 
 <p align="left">
   <a href="https://www.python.org" target="_blank" rel="noreferrer" style="margin-right: 25px;">
@@ -56,7 +56,7 @@
 
 ---
 
-## ⚙️ Data Engineering Stack & Tools
+## Data Engineering Stack & Tools
 
 <p align="left">
   <a href="https://spark.apache.org/" target="_blank" rel="noreferrer" style="margin-right: 22px;">
@@ -93,56 +93,41 @@
 
 ---
 
-## 🏆 GitHub Stats
+## Featured Projects
 
-<table style="width:100%;">
-  <tr>
-    <td style="width:50%; background-color:#1e2a38; padding:10px;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=salt73&show_icons=true&locale=en&layout=compact&bg_color=1e2a38&text_color=cad7e3" alt="salt73 top languages" width="100%" />
-    </td>
-    <td style="width:50%; background-color:#1e2a38; padding:10px;">
-      <img src="https://github-readme-stats.vercel.app/api?username=salt73&show_icons=true&locale=en&bg_color=1e2a38&text_color=cad7e3" alt="salt73 github stats" width="100%" />
-    </td>
-  </tr>
-</table>
+1. **[Teddy the Profiler](https://github.com/Salt73/Teddy-the-profiler)**  
+   Read-only Teradata data-quality desktop profiler that inspects every column for distinct value distributions, NULL counts, and negative values, exporting Excel-ready CSV reports with one-click setup.
 
----
+2. **[The EYE](https://github.com/Salt73/The-Eye)**  
+   Online and offline multilingual desktop vision application with two modes: **READ** (extracts words, numbers, and symbols in Arabic, English, and Latin scripts from any image) and **DESCRIBE** (structured scene overview, exact object counts, dominant colors, and visible text).
 
-## 💼 Featured Projects
+3. **[The Detective](https://github.com/Salt73/The-Detective)**  
+   Online and offline fake-news and credibility investigator combining AI/transformer classification with explainable forensic linguistic clues (English and Arabic clickbait signals, source attribution) and verification checklists.
 
-1. **[🧸 Teddy the Profiler](https://github.com/Salt73/Teddy-the-profiler)**  
-   A cozy, read-only Teradata data-quality desktop profiler that inspects every column for distinct distributions, NULLs, and negative values, exporting clean Excel-ready CSV reports with one-click setup.
+4. **[Mojo the Scraper](https://github.com/Salt73/Mojo-the-scraper)**  
+   Streamlit web-scraping and data-extraction platform with Playwright/Selenium JavaScript rendering, polite `robots.txt` checks, scheduled capture vaults (`mojo_loot/`), built-in Plotly data-quality analytics, and one-click launch.
 
-2. **[👁️ The EYE](https://github.com/Salt73/The-Eye)**  
-   An all-seeing **Online + Offline** desktop vision app with two modes: **READ** (extracts words, numbers, and symbols in Arabic, English & Latin scripts from any image) and **DESCRIBE** (detailed scene overview, exact object counts, colors & visible text).
+5. **[Molly the Assistant](https://github.com/Salt73/Molly-the-assistant)**  
+   AI voice and desktop chat companion powered by the `google-genai` SDK (`gemini-3.8-flash` with automatic fallback), smooth multi-sentence speech synthesis, and a one-click desktop GUI.
 
-3. **[🕵️ The Detective](https://github.com/Salt73/The-Detective)**  
-   A noir **Online + Offline** fake-news & credibility investigator that pairs AI/transformer scoring with explainable forensic clues (English & Arabic clickbait triggers, source anchors) and verification checklists.
-
-4. **[🐵 Mojo the Scraper](https://github.com/Salt73/Mojo-the-scraper)**  
-   Just scrap it 🕸️🕷️ — A Streamlit web-scraping & data-extraction app with Playwright/Selenium JS rendering, polite `robots.txt` checks, scheduled capture vaults (`mojo_loot/`), built-in Plotly quality analytics, and 1-click launch.
-
-5. **[🤖 Molly the Assistant](https://github.com/Salt73/Molly-the-assistant)**  
-   Your cheerful AI voice & desktop chat companion powered by the modern `google-genai` SDK (`gemini-3.8-flash` with automatic fallback), smooth multi-sentence speech synthesis, and a friendly one-click GUI.
-
-6. **[🦜 Molena the Parrot](https://github.com/Salt73/Molena-the-parrot)**  
-   Your bilingual desktop speech companion that listens in English or Arabic with 15-second silence auto-stop, echoes phrases aloud with on-demand Repeat, and exports timestamped transcripts.
+6. **[Molena the Parrot](https://github.com/Salt73/Molena-the-parrot)**  
+   Bilingual (English and Arabic) desktop speech companion with live transcription, 15-second silence auto-stop, on-demand phrase repeat, and timestamped transcript export.
 
 ---
 
-## 📝 Articles & Knowledge Sharing
+## Articles & Knowledge Sharing
 
 - Regularly sharing insights on Data Engineering, Data Quality, and analytics on [LinkedIn](https://www.linkedin.com/in/mohammedsltn)
 
 ---
 
-## 🎉 Fun Fact
+## Fun Fact
 
-Outside of pipelines and data quality checks, I’m a tech enthusiast who loves diving deep into PC and mobile hardware.
+Outside of pipelines and data quality checks, I'm a tech enthusiast who loves diving deep into PC and mobile hardware.
 
 ---
 
-## 🤝 Connect with Me
+## Connect with Me
 
 <p align="left">
   <a href="https://mail.google.com/mail/?view=cm&to=msultann12234@gmail.com" target="_blank" rel="noopener noreferrer" title="Email via Gmail: msultann12234@gmail.com">
@@ -159,7 +144,7 @@ Outside of pipelines and data quality checks, I’m a tech enthusiast who loves 
 </p>
 
 <p align="left">
-  📧 Direct Email: <a href="mailto:msultann12234@gmail.com"><code>msultann12234@gmail.com</code></a> &nbsp;|&nbsp; 💬 Discord: <code>_msltn_</code>
+  Direct Email: <a href="mailto:msultann12234@gmail.com"><code>msultann12234@gmail.com</code></a> &nbsp;|&nbsp; Discord: <code>_msltn_</code>
 </p>
 
 ---
