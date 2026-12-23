@@ -104,13 +104,16 @@
 3. **[🕵️ The Detective](https://github.com/Salt73/The-Detective)**  
    Online and offline fake-news and credibility investigator combining AI/transformer classification with explainable forensic linguistic clues (English and Arabic clickbait signals, source attribution) and verification checklists.
 
-4. **[🐵 Mojo the Scraper](https://github.com/Salt73/Mojo-the-scraper)**  
+4. **[🎭 The Hypocrite](https://github.com/Salt73/The-Hypocrite)**  
+   Local GPU face-replacement, voice-timbre transfer, and deepfake forensic verification studio (NVIDIA & AMD DirectML/CUDA) featuring a 6-model `512×512` HD neural pipeline, zero-jitter optical-flow video stabilization, desktop & mobile Wi-Fi camera capture, dual visible/steganographic provenance watermarks, and **Unmask** synthetic-media detection.
+
+5. **[🐵 Mojo the Scraper](https://github.com/Salt73/Mojo-the-scraper)**  
    Streamlit web-scraping and data-extraction platform with Playwright/Selenium JavaScript rendering, polite `robots.txt` checks, scheduled capture vaults (`mojo_loot/`), built-in Plotly data-quality analytics, and one-click launch.
 
-5. **[🤖 Molly the Assistant](https://github.com/Salt73/Molly-the-assistant)**  
+6. **[🤖 Molly the Assistant](https://github.com/Salt73/Molly-the-assistant)**  
    AI voice and desktop chat companion powered by the `google-genai` SDK (`gemini-3.8-flash` with automatic fallback), smooth multi-sentence speech synthesis, and a one-click desktop GUI.
 
-6. **[🦜 Molena the Parrot](https://github.com/Salt73/Molena-the-parrot)**  
+7. **[🦜 Molena the Parrot](https://github.com/Salt73/Molena-the-parrot)**  
    Bilingual (English and Arabic) desktop speech companion with live transcription, 15-second silence auto-stop, on-demand phrase repeat, and timestamped transcript export.
 
 ---
